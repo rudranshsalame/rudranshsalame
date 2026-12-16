@@ -203,11 +203,11 @@ I believe consistency is the key to becoming a better programmer. Every project,
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=PravinSalame84&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Statistics" />
+<img width="30%" src="https://github-readme-stats.vercel.app/api?username=PravinSalame84&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Statistics" />
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PravinSalame84&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+<img width="30%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PravinSalame84&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 
-<img width="100%" src="https://streak-stats.demolab.com?user=PravinSalame84&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+<img width="30%" src="https://streak-stats.demolab.com?user=PravinSalame84&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
 

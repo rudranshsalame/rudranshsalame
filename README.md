@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/rudranshsalame16/main/assets/profile-photo.jpg" width="155" height="155" style="border-radius: 50%;" alt="Rudransh Salame" />
+<img src="[https://raw.githubusercontent.com/rudranshsalame16/main/assets/profile-photo.jpg](https://github.com/rudranshsalame16/aboutMe/blob/main/Rudransh.jpeg)" width="155" height="155" style="border-radius: 50%;" alt="Rudransh Salame" />
 
 Hi, I'm Rudransh! 👨‍💻
 Learning Today. Building Tomorrow. 🚀

@@ -203,11 +203,11 @@ I believe consistency is the key to becoming a better programmer. Every project,
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=RudranshSalame84&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&include_all_commits=true" alt="GitHub Statistics" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=PravinSalame84&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Statistics" />
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RudranshSalame84&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Most Used Languages" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PravinSalame84&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 
-<img width="100%" src="https://streak-stats.demolab.com?user=RudranshSalame84&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Contribution Streak" />
+<img width="100%" src="https://streak-stats.demolab.com?user=PravinSalame84&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
 
@@ -217,7 +217,7 @@ Every contribution represents another step in my learning journey!
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/RudranshSalame84/RudranshSalame84/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
+<img width="100%" src="https://raw.githubusercontent.com/PravinSalame84/PravinSalame84/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
 
 </div>
 
